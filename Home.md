@@ -1,0 +1,1 @@
+# Ecotshirts was formed in 2019 by Lakshya Mehta to create awareness towards protecting nature and conserving natural resources. ## The main idea behind this initiative was to spread the word about Ecotourism and make people wear Eco-friendly clothes. So he created a website that really paid off in the very beginning 
